@@ -1,9 +1,9 @@
 {
-  "last_updated": "Nov 13, 2026",
+  "last_updated": "Nov 20, 2026",
   "is_first_run": false,
   "kpi": {
-    "total_cards": 587,
-    "returned_cards": 113,
+    "total_cards": 602,
+    "returned_cards": 116,
     "pct_returned": 19.3,
     "avg_return_count": 1.4,
     "failed_qg_count": 2
@@ -32,6 +32,17 @@
       "card_url": "https://trello.com/c/G1kjtXLT/4035-va-update-phone-selection-and-how-to-scan"
     },
     {
+      "card_id": "69e8db97d51d2237e065399f",
+      "ticket_name": "[VA] Fix issue with restrict landscape mode and add \"Rotate back\" popup",
+      "return_count": 3,
+      "current_status": "Code Review",
+      "assignee": "Hemang Chawla, vitalina.r, Iryna, Taras Tsavolyk",
+      "created_date": "2026-11-17",
+      "quality_gate": "yes",
+      "quality_gate_failed": false,
+      "card_url": "https://trello.com/c/hVXSJfw5/4093-va-fix-issue-with-restrict-landscape-mode-and-add-rotate-back-popup"
+    },
+    {
       "card_id": "68f5c4d845a044b175a8eb3d",
       "ticket_name": "[ST][iOS] Add third party non ST URL scan pages as per unified UI",
       "return_count": 3,
@@ -41,17 +52,6 @@
       "quality_gate": "yes",
       "quality_gate_failed": false,
       "card_url": "https://trello.com/c/kTOWjeFw/3786-stios-add-third-party-non-st-url-scan-pages-as-per-unified-ui"
-    },
-    {
-      "card_id": "69e8db97d51d2237e065399f",
-      "ticket_name": "[VA] Fix issue with restrict landscape mode and add \"Rotate back\" popup",
-      "return_count": 3,
-      "current_status": "Development",
-      "assignee": "Hemang Chawla, vitalina.r, Iryna, Taras Tsavolyk",
-      "created_date": "2026-11-04",
-      "quality_gate": "yes",
-      "quality_gate_failed": false,
-      "card_url": "https://trello.com/c/hVXSJfw5/4093-va-fix-issue-with-restrict-landscape-mode-and-add-rotate-back-popup"
     },
     {
       "card_id": "6a574721f83a50925885f9bb",
@@ -153,17 +153,6 @@
       "card_url": "https://trello.com/c/TQ7vwSXC/3724-androidst-okr24-survey-native-app-users-on-choosing-to-not-buy-counterfeits-and-shared-internally-with-scantrusters"
     },
     {
-      "card_id": "6a630e78b2822a3de39e4dda",
-      "ticket_name": "[HCG001] Warranty program",
-      "return_count": 2,
-      "current_status": "Development",
-      "assignee": "Ivanna Kavetska, Dave Hao, Iryna, Bob Zhang",
-      "created_date": "2026-11-10",
-      "quality_gate": "yes",
-      "quality_gate_failed": false,
-      "card_url": "https://trello.com/c/1Wkrk59S/4240-hcg001-warranty-program"
-    },
-    {
       "card_id": "69c274f7271c5e6047226fda",
       "ticket_name": "[BE][Enterprise portal] Update permissions",
       "return_count": 2,
@@ -173,6 +162,17 @@
       "quality_gate": "yes",
       "quality_gate_failed": false,
       "card_url": "https://trello.com/c/5XuzJ1aZ/4043-beenterprise-portal-update-permissions"
+    },
+    {
+      "card_id": "6a630e78b2822a3de39e4dda",
+      "ticket_name": "[HCG001] Warranty program",
+      "return_count": 2,
+      "current_status": "QA Review",
+      "assignee": "Ivanna Kavetska, Dave Hao, Iryna, Bob Zhang",
+      "created_date": "2026-11-18",
+      "quality_gate": "yes",
+      "quality_gate_failed": false,
+      "card_url": "https://trello.com/c/1Wkrk59S/4240-hcg001-warranty-program"
     },
     {
       "card_id": "6a5d53a2fbd95eea2ef83366",
@@ -488,7 +488,7 @@
       "return_count": 1,
       "current_status": "Development",
       "assignee": "Iryna, Dave Hao, Bob Zhang, Ivanna Kavetska",
-      "created_date": "2026-10-22",
+      "created_date": "2026-11-20",
       "quality_gate": "yes",
       "quality_gate_failed": false,
       "card_url": "https://trello.com/c/gQO6deo6/4366-fern001-separate-dashboard-for-licensees"
@@ -532,7 +532,7 @@
       "return_count": 1,
       "current_status": "Development",
       "assignee": "Rizwan, jelle.sturm, Iryna, Hemang Chawla",
-      "created_date": "2026-11-10",
+      "created_date": "2026-11-16",
       "quality_gate": "yes",
       "quality_gate_failed": false,
       "card_url": "https://trello.com/c/7Q0hFTZ4/4437-email-work-order-due-date-weekly-printer-digest-and-brand-at-risk-escalation-emails"
@@ -542,30 +542,19 @@
       "ticket_name": "[BUBS001] Consumer Scan QR",
       "return_count": 1,
       "current_status": "Development",
-      "assignee": "Lance Huang - ScanTrust, Andrew, Eli Conroy, Iryna, vitalina.r",
-      "created_date": "2026-11-12",
+      "assignee": "Lance Huang - ScanTrust, Andrew, Eli Conroy, Iryna, vitalina.r, Dave Hao, Martyn Hill",
+      "created_date": "2026-11-20",
       "quality_gate": "yes",
       "quality_gate_failed": false,
       "card_url": "https://trello.com/c/Zj9hW64t/4503-bubs001-consumer-scan-qr"
-    },
-    {
-      "card_id": "6aeaf61386c2dc169c4111ae",
-      "ticket_name": "[BUBS001] Data Migration",
-      "return_count": 1,
-      "current_status": "Development",
-      "assignee": "Andrew, Iryna, Lance Huang - ScanTrust, vitalina.r, Dave Hao, Eli Conroy",
-      "created_date": "2026-11-12",
-      "quality_gate": "yes",
-      "quality_gate_failed": false,
-      "card_url": "https://trello.com/c/t7eperz8/4485-bubs001-data-migration"
     },
     {
       "card_id": "6a509911c7a099d71b83f1e0",
       "ticket_name": "[BUBS001] Migrate TCAS (TrustCodes Activation Service) to ST system",
       "return_count": 1,
       "current_status": "Development",
-      "assignee": "Lance Huang - ScanTrust, Andrew, Eli Conroy, Iryna, Diana Fomina, vitalina.r",
-      "created_date": "2026-11-12",
+      "assignee": "Lance Huang - ScanTrust, Andrew, Eli Conroy, Iryna, Diana Fomina, vitalina.r, Martyn Hill",
+      "created_date": "2026-11-20",
       "quality_gate": "yes",
       "quality_gate_failed": false,
       "card_url": "https://trello.com/c/pUknxKmN/4205-bubs001-migrate-tcas-trustcodes-activation-service-to-st-system"
@@ -575,8 +564,8 @@
       "ticket_name": "[BUBS001] QA QR (Production QA Controls)",
       "return_count": 1,
       "current_status": "Development",
-      "assignee": "Andrew, Iryna, Lance Huang - ScanTrust, vitalina.r, Rizwan",
-      "created_date": "2026-11-11",
+      "assignee": "Andrew, Iryna, Lance Huang - ScanTrust, vitalina.r, Rizwan, Martyn Hill",
+      "created_date": "2026-11-20",
       "quality_gate": "yes",
       "quality_gate_failed": false,
       "card_url": "https://trello.com/c/0FcX43pt/4502-bubs001-qa-qr-production-qa-controls"
@@ -587,21 +576,43 @@
       "return_count": 1,
       "current_status": "Development",
       "assignee": "Andrew, Iryna, Lance Huang - ScanTrust, vitalina.r, Dave Hao, Eli Conroy",
-      "created_date": "2026-11-13",
+      "created_date": "2026-11-17",
       "quality_gate": "yes",
       "quality_gate_failed": false,
       "card_url": "https://trello.com/c/RU1uVMYe/4484-manuka001-data-migration"
     },
     {
-      "card_id": "6a9e5cd60ff812efcc8b9bca",
-      "ticket_name": "[STE][Android] Release 2.4.0",
+      "card_id": "6afab7bf50ca1781c723c4d7",
+      "ticket_name": "[QR Manager] Intelligent redirect AI assistant",
       "return_count": 1,
-      "current_status": "Done (only for QA team)",
-      "assignee": "Rizwan, Tom.Ji, Iryna, vitalina.r",
-      "created_date": "2026-11-10",
+      "current_status": "Development",
+      "assignee": "Arthur Souviron, Iryna, vitalina.r",
+      "created_date": "2026-11-17",
       "quality_gate": "yes",
       "quality_gate_failed": false,
-      "card_url": "https://trello.com/c/0D2a5itq/4354-steandroid-release-240"
+      "card_url": "https://trello.com/c/Ezue8P98/4520-qr-manager-intelligent-redirect-ai-assistant"
+    },
+    {
+      "card_id": "6afd72614d500779c3022fb6",
+      "ticket_name": "[Portal] STE admin: switch a company's plan between ST Pro and U-Label",
+      "return_count": 1,
+      "current_status": "Development",
+      "assignee": "Iryna, Ivanna Kavetska, Arthur Souviron, Yan, jelle.sturm",
+      "created_date": "2026-11-19",
+      "quality_gate": "yes",
+      "quality_gate_failed": false,
+      "card_url": "https://trello.com/c/tV8TW3XF/4525-portal-ste-admin-switch-a-companys-plan-between-st-pro-and-u-label"
+    },
+    {
+      "card_id": "6aeaf61386c2dc169c4111ae",
+      "ticket_name": "[BUBS001] Data Migration",
+      "return_count": 1,
+      "current_status": "QA Review",
+      "assignee": "Andrew, Iryna, Lance Huang - ScanTrust, vitalina.r, Dave Hao, Eli Conroy, Martyn Hill",
+      "created_date": "2026-11-20",
+      "quality_gate": "yes",
+      "quality_gate_failed": false,
+      "card_url": "https://trello.com/c/t7eperz8/4485-bubs001-data-migration"
     },
     {
       "card_id": "6942ca73ee339e46f9eb7f9e",
@@ -615,28 +626,6 @@
       "card_url": "https://trello.com/c/ry5oUDo6/4141-portalcode-ingestion-ux-product-select-dropdown-shows-irrelevant-products"
     },
     {
-      "card_id": "6aacf3564c5d9be9381900a3",
-      "ticket_name": "[STE][Android] unify the behavior of how to handle the auth-task on the ios and android.",
-      "return_count": 1,
-      "current_status": "Done (only for QA team)",
-      "assignee": "Tom.Ji, Rizwan, Iryna, vitalina.r",
-      "created_date": "2026-11-10",
-      "quality_gate": "yes",
-      "quality_gate_failed": false,
-      "card_url": "https://trello.com/c/zAYBNEDG/4377-steandroid-unify-the-behavior-of-how-to-handle-the-auth-task-on-the-ios-and-android"
-    },
-    {
-      "card_id": "6971fb20b959d3e880f8efda",
-      "ticket_name": "[STE][Android] App crashes when a user with 2FA is logging in",
-      "return_count": 1,
-      "current_status": "Done (only for QA team)",
-      "assignee": "Rizwan, vitalina.r, Iryna, Tom.Ji",
-      "created_date": "2026-11-10",
-      "quality_gate": "yes",
-      "quality_gate_failed": false,
-      "card_url": "https://trello.com/c/KTTsC6qi/4446-steandroid-app-crashes-when-a-user-with-2fa-is-logging-in"
-    },
-    {
       "card_id": "6ae31ecad9a89252b277698e",
       "ticket_name": "[QR Manager] [ST Pro] [e-label portal][e-label editor] Naming template placeholders not resolved when downloading a newly created QR code",
       "return_count": 1,
@@ -648,15 +637,15 @@
       "card_url": "https://trello.com/c/mNvoxYUr/4469-qr-manager-st-pro-e-label-portale-label-editor-naming-template-placeholders-not-resolved-when-downloading-a-newly-created-qr-cod"
     },
     {
-      "card_id": "6aabab6f4fe6c352961a1778",
-      "ticket_name": "[STE Editor] Release Checklist",
+      "card_id": "6ae35d926f7f67543c97985e",
+      "ticket_name": "[Gallery] [E-label] Different number of tags: 6 on the Gallery page, 7 in the Select Image pop-up",
       "return_count": 1,
-      "current_status": "Ready for Release",
-      "assignee": "Iryna, vitalina.r, Rizwan, Taras Tsavolyk",
-      "created_date": "2026-11-12",
+      "current_status": "Done (only for QA team)",
+      "assignee": "Ivanna Kavetska, Iryna, Yan, Khalid Lamptey",
+      "created_date": "2026-11-19",
       "quality_gate": "yes",
       "quality_gate_failed": false,
-      "card_url": "https://trello.com/c/NBuhh9l8/4374-ste-editor-release-checklist"
+      "card_url": "https://trello.com/c/K91cHQYD/4513-gallery-e-label-different-number-of-tags-6-on-the-gallery-page-7-in-the-select-image-pop-up"
     },
     {
       "card_id": "6a508f5937f50105572f8d82",
@@ -668,6 +657,50 @@
       "quality_gate": "yes",
       "quality_gate_failed": false,
       "card_url": "https://trello.com/c/48k19BzF/4202-manuka001-mcc-process-adjustment"
+    },
+    {
+      "card_id": "6971fb20b959d3e880f8efda",
+      "ticket_name": "[STE][Android] App crashes when a user with 2FA is logging in",
+      "return_count": 1,
+      "current_status": "Delivered November 2026",
+      "assignee": "Rizwan, vitalina.r, Iryna, Tom.Ji",
+      "created_date": "2026-11-19",
+      "quality_gate": "yes",
+      "quality_gate_failed": false,
+      "card_url": "https://trello.com/c/KTTsC6qi/4446-steandroid-app-crashes-when-a-user-with-2fa-is-logging-in"
+    },
+    {
+      "card_id": "6aacf3564c5d9be9381900a3",
+      "ticket_name": "[STE][Android] unify the behavior of how to handle the auth-task on the ios and android.",
+      "return_count": 1,
+      "current_status": "Delivered November 2026",
+      "assignee": "Tom.Ji, Rizwan, Iryna, vitalina.r",
+      "created_date": "2026-11-19",
+      "quality_gate": "yes",
+      "quality_gate_failed": false,
+      "card_url": "https://trello.com/c/zAYBNEDG/4377-steandroid-unify-the-behavior-of-how-to-handle-the-auth-task-on-the-ios-and-android"
+    },
+    {
+      "card_id": "6a9e5cd60ff812efcc8b9bca",
+      "ticket_name": "[STE][Android] Release 2.4.0",
+      "return_count": 1,
+      "current_status": "Delivered November 2026",
+      "assignee": "Rizwan, Tom.Ji, Iryna, vitalina.r",
+      "created_date": "2026-11-19",
+      "quality_gate": "yes",
+      "quality_gate_failed": false,
+      "card_url": "https://trello.com/c/0D2a5itq/4354-steandroid-release-240"
+    },
+    {
+      "card_id": "6aabab6f4fe6c352961a1778",
+      "ticket_name": "[STE Editor] Release Checklist",
+      "return_count": 1,
+      "current_status": "Delivered November 2026",
+      "assignee": "Iryna, vitalina.r, Rizwan, Taras Tsavolyk",
+      "created_date": "2026-11-18",
+      "quality_gate": "yes",
+      "quality_gate_failed": false,
+      "card_url": "https://trello.com/c/NBuhh9l8/4374-ste-editor-release-checklist"
     },
     {
       "card_id": "6ae076a1ed1a31b5a7c00cef",
@@ -1280,82 +1313,46 @@
   "weekly": {
     "kpi": {
       "total_cards": 67,
-      "returned_cards": 6,
-      "pct_returned": 9.0,
+      "returned_cards": 3,
+      "pct_returned": 4.5,
       "avg_return_count": 1.0,
       "failed_qg_count": 0
     },
     "tickets": [
       {
-        "card_id": "6ad9ca8d636228b35f18739e",
-        "ticket_name": "[Email] Work order due date: weekly printer digest and brand at-risk / escalation emails",
+        "card_id": "6afab7bf50ca1781c723c4d7",
+        "ticket_name": "[QR Manager] Intelligent redirect AI assistant",
         "return_count": 1,
         "current_status": "Development",
-        "assignee": "Rizwan, jelle.sturm, Iryna, Hemang Chawla",
-        "created_date": "2026-11-10",
+        "assignee": "Arthur Souviron, Iryna, vitalina.r",
+        "created_date": "2026-11-17",
         "quality_gate": "yes",
         "quality_gate_failed": false,
-        "card_url": "https://trello.com/c/7Q0hFTZ4/4437-email-work-order-due-date-weekly-printer-digest-and-brand-at-risk-escalation-emails",
+        "card_url": "https://trello.com/c/Ezue8P98/4520-qr-manager-intelligent-redirect-ai-assistant",
         "new_returns": 1
       },
       {
-        "card_id": "6af17d3824c3fa00088e98b2",
-        "ticket_name": "[BUBS001] Consumer Scan QR",
+        "card_id": "6afd72614d500779c3022fb6",
+        "ticket_name": "[Portal] STE admin: switch a company's plan between ST Pro and U-Label",
         "return_count": 1,
         "current_status": "Development",
-        "assignee": "Lance Huang - ScanTrust, Andrew, Eli Conroy, Iryna, vitalina.r",
-        "created_date": "2026-11-12",
+        "assignee": "Iryna, Ivanna Kavetska, Arthur Souviron, Yan, jelle.sturm",
+        "created_date": "2026-11-19",
         "quality_gate": "yes",
         "quality_gate_failed": false,
-        "card_url": "https://trello.com/c/Zj9hW64t/4503-bubs001-consumer-scan-qr",
+        "card_url": "https://trello.com/c/tV8TW3XF/4525-portal-ste-admin-switch-a-companys-plan-between-st-pro-and-u-label",
         "new_returns": 1
       },
       {
-        "card_id": "6aeaf61386c2dc169c4111ae",
-        "ticket_name": "[BUBS001] Data Migration",
+        "card_id": "6ae35d926f7f67543c97985e",
+        "ticket_name": "[Gallery] [E-label] Different number of tags: 6 on the Gallery page, 7 in the Select Image pop-up",
         "return_count": 1,
-        "current_status": "Development",
-        "assignee": "Andrew, Iryna, Lance Huang - ScanTrust, vitalina.r, Dave Hao, Eli Conroy",
-        "created_date": "2026-11-12",
+        "current_status": "Done (only for QA team)",
+        "assignee": "Ivanna Kavetska, Iryna, Yan, Khalid Lamptey",
+        "created_date": "2026-11-19",
         "quality_gate": "yes",
         "quality_gate_failed": false,
-        "card_url": "https://trello.com/c/t7eperz8/4485-bubs001-data-migration",
-        "new_returns": 1
-      },
-      {
-        "card_id": "6a509911c7a099d71b83f1e0",
-        "ticket_name": "[BUBS001] Migrate TCAS (TrustCodes Activation Service) to ST system",
-        "return_count": 1,
-        "current_status": "Development",
-        "assignee": "Lance Huang - ScanTrust, Andrew, Eli Conroy, Iryna, Diana Fomina, vitalina.r",
-        "created_date": "2026-11-12",
-        "quality_gate": "yes",
-        "quality_gate_failed": false,
-        "card_url": "https://trello.com/c/pUknxKmN/4205-bubs001-migrate-tcas-trustcodes-activation-service-to-st-system",
-        "new_returns": 1
-      },
-      {
-        "card_id": "6af17c40875d09ac0b07f8aa",
-        "ticket_name": "[BUBS001] QA QR (Production QA Controls)",
-        "return_count": 1,
-        "current_status": "Development",
-        "assignee": "Andrew, Iryna, Lance Huang - ScanTrust, vitalina.r, Rizwan",
-        "created_date": "2026-11-11",
-        "quality_gate": "yes",
-        "quality_gate_failed": false,
-        "card_url": "https://trello.com/c/0FcX43pt/4502-bubs001-qa-qr-production-qa-controls",
-        "new_returns": 1
-      },
-      {
-        "card_id": "6aeaf478bdcc5b0e5a647fc4",
-        "ticket_name": "[MANUKA001] Data Migration",
-        "return_count": 1,
-        "current_status": "Development",
-        "assignee": "Andrew, Iryna, Lance Huang - ScanTrust, vitalina.r, Dave Hao, Eli Conroy",
-        "created_date": "2026-11-13",
-        "quality_gate": "yes",
-        "quality_gate_failed": false,
-        "card_url": "https://trello.com/c/RU1uVMYe/4484-manuka001-data-migration",
+        "card_url": "https://trello.com/c/K91cHQYD/4513-gallery-e-label-different-number-of-tags-6-on-the-gallery-page-7-in-the-select-image-pop-up",
         "new_returns": 1
       }
     ],
@@ -1365,10 +1362,10 @@
     "label": "Q4 2026",
     "is_new": false,
     "kpi": {
-      "total_cards": 174,
-      "returned_cards": 19,
-      "pct_returned": 10.9,
-      "avg_return_count": 1.1,
+      "total_cards": 189,
+      "returned_cards": 22,
+      "pct_returned": 11.6,
+      "avg_return_count": 1.0,
       "failed_qg_count": 0
     },
     "tickets": [
@@ -1383,6 +1380,18 @@
         "quality_gate_failed": false,
         "card_url": "https://trello.com/c/z33F1VfT/4227-va-help-page-shows-static-image-instead-of-scan-animation-before-how-to-scan",
         "new_returns": 2
+      },
+      {
+        "card_id": "69e8db97d51d2237e065399f",
+        "ticket_name": "[VA] Fix issue with restrict landscape mode and add \"Rotate back\" popup",
+        "return_count": 3,
+        "current_status": "Code Review",
+        "assignee": "Hemang Chawla, vitalina.r, Iryna, Taras Tsavolyk",
+        "created_date": "2026-11-17",
+        "quality_gate": "yes",
+        "quality_gate_failed": false,
+        "card_url": "https://trello.com/c/hVXSJfw5/4093-va-fix-issue-with-restrict-landscape-mode-and-add-rotate-back-popup",
+        "new_returns": 1
       },
       {
         "card_id": "6abbe357e2b3e5c03cf5c284",
@@ -1409,24 +1418,12 @@
         "new_returns": 1
       },
       {
-        "card_id": "69e8db97d51d2237e065399f",
-        "ticket_name": "[VA] Fix issue with restrict landscape mode and add \"Rotate back\" popup",
-        "return_count": 3,
-        "current_status": "Development",
-        "assignee": "Hemang Chawla, vitalina.r, Iryna, Taras Tsavolyk",
-        "created_date": "2026-11-04",
-        "quality_gate": "yes",
-        "quality_gate_failed": false,
-        "card_url": "https://trello.com/c/hVXSJfw5/4093-va-fix-issue-with-restrict-landscape-mode-and-add-rotate-back-popup",
-        "new_returns": 1
-      },
-      {
         "card_id": "6ad9ca8d636228b35f18739e",
         "ticket_name": "[Email] Work order due date: weekly printer digest and brand at-risk / escalation emails",
         "return_count": 1,
         "current_status": "Development",
         "assignee": "Rizwan, jelle.sturm, Iryna, Hemang Chawla",
-        "created_date": "2026-11-10",
+        "created_date": "2026-11-16",
         "quality_gate": "yes",
         "quality_gate_failed": false,
         "card_url": "https://trello.com/c/7Q0hFTZ4/4437-email-work-order-due-date-weekly-printer-digest-and-brand-at-risk-escalation-emails",
@@ -1437,23 +1434,11 @@
         "ticket_name": "[BUBS001] Consumer Scan QR",
         "return_count": 1,
         "current_status": "Development",
-        "assignee": "Lance Huang - ScanTrust, Andrew, Eli Conroy, Iryna, vitalina.r",
-        "created_date": "2026-11-12",
+        "assignee": "Lance Huang - ScanTrust, Andrew, Eli Conroy, Iryna, vitalina.r, Dave Hao, Martyn Hill",
+        "created_date": "2026-11-20",
         "quality_gate": "yes",
         "quality_gate_failed": false,
         "card_url": "https://trello.com/c/Zj9hW64t/4503-bubs001-consumer-scan-qr",
-        "new_returns": 1
-      },
-      {
-        "card_id": "6aeaf61386c2dc169c4111ae",
-        "ticket_name": "[BUBS001] Data Migration",
-        "return_count": 1,
-        "current_status": "Development",
-        "assignee": "Andrew, Iryna, Lance Huang - ScanTrust, vitalina.r, Dave Hao, Eli Conroy",
-        "created_date": "2026-11-12",
-        "quality_gate": "yes",
-        "quality_gate_failed": false,
-        "card_url": "https://trello.com/c/t7eperz8/4485-bubs001-data-migration",
         "new_returns": 1
       },
       {
@@ -1461,8 +1446,8 @@
         "ticket_name": "[BUBS001] Migrate TCAS (TrustCodes Activation Service) to ST system",
         "return_count": 1,
         "current_status": "Development",
-        "assignee": "Lance Huang - ScanTrust, Andrew, Eli Conroy, Iryna, Diana Fomina, vitalina.r",
-        "created_date": "2026-11-12",
+        "assignee": "Lance Huang - ScanTrust, Andrew, Eli Conroy, Iryna, Diana Fomina, vitalina.r, Martyn Hill",
+        "created_date": "2026-11-20",
         "quality_gate": "yes",
         "quality_gate_failed": false,
         "card_url": "https://trello.com/c/pUknxKmN/4205-bubs001-migrate-tcas-trustcodes-activation-service-to-st-system",
@@ -1473,8 +1458,8 @@
         "ticket_name": "[BUBS001] QA QR (Production QA Controls)",
         "return_count": 1,
         "current_status": "Development",
-        "assignee": "Andrew, Iryna, Lance Huang - ScanTrust, vitalina.r, Rizwan",
-        "created_date": "2026-11-11",
+        "assignee": "Andrew, Iryna, Lance Huang - ScanTrust, vitalina.r, Rizwan, Martyn Hill",
+        "created_date": "2026-11-20",
         "quality_gate": "yes",
         "quality_gate_failed": false,
         "card_url": "https://trello.com/c/0FcX43pt/4502-bubs001-qa-qr-production-qa-controls",
@@ -1486,22 +1471,46 @@
         "return_count": 1,
         "current_status": "Development",
         "assignee": "Andrew, Iryna, Lance Huang - ScanTrust, vitalina.r, Dave Hao, Eli Conroy",
-        "created_date": "2026-11-13",
+        "created_date": "2026-11-17",
         "quality_gate": "yes",
         "quality_gate_failed": false,
         "card_url": "https://trello.com/c/RU1uVMYe/4484-manuka001-data-migration",
         "new_returns": 1
       },
       {
-        "card_id": "6a9e5cd60ff812efcc8b9bca",
-        "ticket_name": "[STE][Android] Release 2.4.0",
+        "card_id": "6afab7bf50ca1781c723c4d7",
+        "ticket_name": "[QR Manager] Intelligent redirect AI assistant",
         "return_count": 1,
-        "current_status": "Done (only for QA team)",
-        "assignee": "Rizwan, Tom.Ji, Iryna, vitalina.r",
-        "created_date": "2026-11-10",
+        "current_status": "Development",
+        "assignee": "Arthur Souviron, Iryna, vitalina.r",
+        "created_date": "2026-11-17",
         "quality_gate": "yes",
         "quality_gate_failed": false,
-        "card_url": "https://trello.com/c/0D2a5itq/4354-steandroid-release-240",
+        "card_url": "https://trello.com/c/Ezue8P98/4520-qr-manager-intelligent-redirect-ai-assistant",
+        "new_returns": 1
+      },
+      {
+        "card_id": "6afd72614d500779c3022fb6",
+        "ticket_name": "[Portal] STE admin: switch a company's plan between ST Pro and U-Label",
+        "return_count": 1,
+        "current_status": "Development",
+        "assignee": "Iryna, Ivanna Kavetska, Arthur Souviron, Yan, jelle.sturm",
+        "created_date": "2026-11-19",
+        "quality_gate": "yes",
+        "quality_gate_failed": false,
+        "card_url": "https://trello.com/c/tV8TW3XF/4525-portal-ste-admin-switch-a-companys-plan-between-st-pro-and-u-label",
+        "new_returns": 1
+      },
+      {
+        "card_id": "6aeaf61386c2dc169c4111ae",
+        "ticket_name": "[BUBS001] Data Migration",
+        "return_count": 1,
+        "current_status": "QA Review",
+        "assignee": "Andrew, Iryna, Lance Huang - ScanTrust, vitalina.r, Dave Hao, Eli Conroy, Martyn Hill",
+        "created_date": "2026-11-20",
+        "quality_gate": "yes",
+        "quality_gate_failed": false,
+        "card_url": "https://trello.com/c/t7eperz8/4485-bubs001-data-migration",
         "new_returns": 1
       },
       {
@@ -1517,30 +1526,6 @@
         "new_returns": 1
       },
       {
-        "card_id": "6aacf3564c5d9be9381900a3",
-        "ticket_name": "[STE][Android] unify the behavior of how to handle the auth-task on the ios and android.",
-        "return_count": 1,
-        "current_status": "Done (only for QA team)",
-        "assignee": "Tom.Ji, Rizwan, Iryna, vitalina.r",
-        "created_date": "2026-11-10",
-        "quality_gate": "yes",
-        "quality_gate_failed": false,
-        "card_url": "https://trello.com/c/zAYBNEDG/4377-steandroid-unify-the-behavior-of-how-to-handle-the-auth-task-on-the-ios-and-android",
-        "new_returns": 1
-      },
-      {
-        "card_id": "6971fb20b959d3e880f8efda",
-        "ticket_name": "[STE][Android] App crashes when a user with 2FA is logging in",
-        "return_count": 1,
-        "current_status": "Done (only for QA team)",
-        "assignee": "Rizwan, vitalina.r, Iryna, Tom.Ji",
-        "created_date": "2026-11-10",
-        "quality_gate": "yes",
-        "quality_gate_failed": false,
-        "card_url": "https://trello.com/c/KTTsC6qi/4446-steandroid-app-crashes-when-a-user-with-2fa-is-logging-in",
-        "new_returns": 1
-      },
-      {
         "card_id": "6ae31ecad9a89252b277698e",
         "ticket_name": "[QR Manager] [ST Pro] [e-label portal][e-label editor] Naming template placeholders not resolved when downloading a newly created QR code",
         "return_count": 1,
@@ -1553,6 +1538,18 @@
         "new_returns": 1
       },
       {
+        "card_id": "6ae35d926f7f67543c97985e",
+        "ticket_name": "[Gallery] [E-label] Different number of tags: 6 on the Gallery page, 7 in the Select Image pop-up",
+        "return_count": 1,
+        "current_status": "Done (only for QA team)",
+        "assignee": "Ivanna Kavetska, Iryna, Yan, Khalid Lamptey",
+        "created_date": "2026-11-19",
+        "quality_gate": "yes",
+        "quality_gate_failed": false,
+        "card_url": "https://trello.com/c/K91cHQYD/4513-gallery-e-label-different-number-of-tags-6-on-the-gallery-page-7-in-the-select-image-pop-up",
+        "new_returns": 1
+      },
+      {
         "card_id": "6a508f5937f50105572f8d82",
         "ticket_name": "[MANUKA001] MCC Process Adjustment",
         "return_count": 1,
@@ -1562,6 +1559,42 @@
         "quality_gate": "yes",
         "quality_gate_failed": false,
         "card_url": "https://trello.com/c/48k19BzF/4202-manuka001-mcc-process-adjustment",
+        "new_returns": 1
+      },
+      {
+        "card_id": "6971fb20b959d3e880f8efda",
+        "ticket_name": "[STE][Android] App crashes when a user with 2FA is logging in",
+        "return_count": 1,
+        "current_status": "Delivered November 2026",
+        "assignee": "Rizwan, vitalina.r, Iryna, Tom.Ji",
+        "created_date": "2026-11-19",
+        "quality_gate": "yes",
+        "quality_gate_failed": false,
+        "card_url": "https://trello.com/c/KTTsC6qi/4446-steandroid-app-crashes-when-a-user-with-2fa-is-logging-in",
+        "new_returns": 1
+      },
+      {
+        "card_id": "6aacf3564c5d9be9381900a3",
+        "ticket_name": "[STE][Android] unify the behavior of how to handle the auth-task on the ios and android.",
+        "return_count": 1,
+        "current_status": "Delivered November 2026",
+        "assignee": "Tom.Ji, Rizwan, Iryna, vitalina.r",
+        "created_date": "2026-11-19",
+        "quality_gate": "yes",
+        "quality_gate_failed": false,
+        "card_url": "https://trello.com/c/zAYBNEDG/4377-steandroid-unify-the-behavior-of-how-to-handle-the-auth-task-on-the-ios-and-android",
+        "new_returns": 1
+      },
+      {
+        "card_id": "6a9e5cd60ff812efcc8b9bca",
+        "ticket_name": "[STE][Android] Release 2.4.0",
+        "return_count": 1,
+        "current_status": "Delivered November 2026",
+        "assignee": "Rizwan, Tom.Ji, Iryna, vitalina.r",
+        "created_date": "2026-11-19",
+        "quality_gate": "yes",
+        "quality_gate_failed": false,
+        "card_url": "https://trello.com/c/0D2a5itq/4354-steandroid-release-240",
         "new_returns": 1
       },
       {
