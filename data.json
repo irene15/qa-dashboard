@@ -1,10 +1,10 @@
 {
-  "last_updated": "Dec 11, 2026",
+  "last_updated": "Dec 18, 2026",
   "is_first_run": false,
   "kpi": {
-    "total_cards": 632,
-    "returned_cards": 129,
-    "pct_returned": 20.4,
+    "total_cards": 640,
+    "returned_cards": 131,
+    "pct_returned": 20.5,
     "avg_return_count": 1.4,
     "failed_qg_count": 2
   },
@@ -35,9 +35,9 @@
       "card_id": "6aa7f8d3337a165dee392080",
       "ticket_name": "[FERN001] Separate Dashboard for Licensees",
       "return_count": 4,
-      "current_status": "Ready for Release",
+      "current_status": "Delivered December 2026",
       "assignee": "Iryna, Dave Hao, Bob Zhang, Ivanna Kavetska",
-      "created_date": "2026-12-07",
+      "created_date": "2026-12-16",
       "quality_gate": "yes",
       "quality_gate_failed": false,
       "card_url": "https://trello.com/c/gQO6deo6/4366-fern001-separate-dashboard-for-licensees"
@@ -179,8 +179,8 @@
       "ticket_name": "[MANUKA001] Data Migration",
       "return_count": 2,
       "current_status": "Development",
-      "assignee": "Andrew, Iryna, Lance Huang - ScanTrust, vitalina.r, Dave Hao, Eli Conroy",
-      "created_date": "2026-12-01",
+      "assignee": "Andrew, Iryna, Lance Huang - ScanTrust, vitalina.r, Dave Hao, Eli Conroy, Martyn Hill",
+      "created_date": "2026-12-15",
       "quality_gate": "yes",
       "quality_gate_failed": false,
       "card_url": "https://trello.com/c/RU1uVMYe/4484-manuka001-data-migration"
@@ -202,7 +202,7 @@
       "return_count": 2,
       "current_status": "Development",
       "assignee": "Lance Huang - ScanTrust, Andrew, Eli Conroy, Iryna, vitalina.r, Martyn Hill",
-      "created_date": "2026-12-11",
+      "created_date": "2026-12-17",
       "quality_gate": "yes",
       "quality_gate_failed": false,
       "card_url": "https://trello.com/c/pUknxKmN/4205-bubs001-migrate-tcas-trustcodes-activation-service-to-st-system"
@@ -211,9 +211,9 @@
       "card_id": "6aeaf61386c2dc169c4111ae",
       "ticket_name": "[BUBS001] Data Migration",
       "return_count": 2,
-      "current_status": "Ready for Release",
+      "current_status": "Development",
       "assignee": "Andrew, Iryna, Lance Huang - ScanTrust, vitalina.r, Dave Hao, Eli Conroy, Martyn Hill",
-      "created_date": "2026-12-01",
+      "created_date": "2026-12-16",
       "quality_gate": "yes",
       "quality_gate_failed": false,
       "card_url": "https://trello.com/c/t7eperz8/4485-bubs001-data-migration"
@@ -395,17 +395,6 @@
       "card_url": "https://trello.com/c/JLifCqJJ/4011-enterprise-portal-brand-and-product-fields-bulk-translation-by-excel-upload"
     },
     {
-      "card_id": "6b1294cccc27e7f6394a3dd2",
-      "ticket_name": "[Portal] Show full product name in the Overview dashboard Product filter",
-      "return_count": 1,
-      "current_status": "Code Review",
-      "assignee": "Yan, Taras Tsavolyk, Arthur Souviron, Iryna, vitalina.r",
-      "created_date": "2026-12-11",
-      "quality_gate": "yes",
-      "quality_gate_failed": false,
-      "card_url": "https://trello.com/c/2RmiRNbT/4588-portal-show-full-product-name-in-the-overview-dashboard-product-filter"
-    },
-    {
       "card_id": "6a221c69b4b72bbdbab49689",
       "ticket_name": "[ULBS-CSV import] Fix contains markers show as real ingredients",
       "return_count": 1,
@@ -571,6 +560,17 @@
       "card_url": "https://trello.com/c/I0oPDsgF/4544-gallery-support-for-font-uploads"
     },
     {
+      "card_id": "6a5093aaf5812be5fe1c6f6c",
+      "ticket_name": "[MANUKA001] Migrate TCLM (TrustCodes Label Manager) to ST system",
+      "return_count": 1,
+      "current_status": "Development",
+      "assignee": "Lance Huang - ScanTrust, Andrew, Iryna, Eli Conroy, vitalina.r, Martyn Hill",
+      "created_date": "2026-12-17",
+      "quality_gate": "yes",
+      "quality_gate_failed": false,
+      "card_url": "https://trello.com/c/pXGZ5NkC/4203-manuka001-migrate-tclm-trustcodes-label-manager-to-st-system"
+    },
+    {
       "card_id": "6b1142bb02d64f3e954d7adb",
       "ticket_name": "Portal: revamp the registration page",
       "return_count": 1,
@@ -593,34 +593,45 @@
       "card_url": "https://trello.com/c/2zlYTAnB/4558-st-pro-dashboard-redesign"
     },
     {
-      "card_id": "6af4421a4792b5e9431ad944",
-      "ticket_name": "[SFTP CSV Import] support packaging information field",
-      "return_count": 1,
-      "current_status": "Development",
-      "assignee": "Yan, Ivanna Kavetska, Dave Hao, Iryna",
-      "created_date": "2026-12-07",
-      "quality_gate": "yes",
-      "quality_gate_failed": false,
-      "card_url": "https://trello.com/c/heRi9v8A/4553-sftp-csv-import-support-packaging-information-field"
-    },
-    {
       "card_id": "6afab9f2373efacc5aec85bc",
       "ticket_name": "[MANUKA001] Consumer Scan QR",
       "return_count": 1,
       "current_status": "Development",
       "assignee": "Lance Huang - ScanTrust, Andrew, Iryna, Eli Conroy, vitalina.r, Martyn Hill",
-      "created_date": "2026-12-10",
+      "created_date": "2026-12-18",
       "quality_gate": "yes",
       "quality_gate_failed": false,
       "card_url": "https://trello.com/c/Z4gjSyXk/4521-manuka001-consumer-scan-qr"
     },
     {
+      "card_id": "6b1294cccc27e7f6394a3dd2",
+      "ticket_name": "[Portal] Show full product name in the Overview dashboard Product filter",
+      "return_count": 1,
+      "current_status": "QA Review",
+      "assignee": "Yan, Taras Tsavolyk, Arthur Souviron, Iryna, vitalina.r",
+      "created_date": "2026-12-18",
+      "quality_gate": "yes",
+      "quality_gate_failed": false,
+      "card_url": "https://trello.com/c/2RmiRNbT/4588-portal-show-full-product-name-in-the-overview-dashboard-product-filter"
+    },
+    {
+      "card_id": "6b2202f6eb72206fda33d173",
+      "ticket_name": "[Portal] Site Admin revamp: side menu layout, one company filter for all sections, sticky pagers",
+      "return_count": 1,
+      "current_status": "QA Review",
+      "assignee": "Michael Tai, Iryna, vitalina.r",
+      "created_date": "2026-12-18",
+      "quality_gate": "yes",
+      "quality_gate_failed": false,
+      "card_url": "https://trello.com/c/7KuXeGUI/4602-portal-site-admin-revamp-side-menu-layout-one-company-filter-for-all-sections-sticky-pagers"
+    },
+    {
       "card_id": "6b1bdb679197a6ed492dbf18",
       "ticket_name": "[Portal] Side menu opens slowly in Firefox because of the staging overlay",
       "return_count": 1,
-      "current_status": "Development",
+      "current_status": "QA Review",
       "assignee": "Taras Tsavolyk, Arthur Souviron, Iryna, vitalina.r",
-      "created_date": "2026-12-11",
+      "created_date": "2026-12-18",
       "quality_gate": "yes",
       "quality_gate_failed": false,
       "card_url": "https://trello.com/c/4VZznZS1/4600-portal-side-menu-opens-slowly-in-firefox-because-of-the-staging-overlay"
@@ -778,6 +789,17 @@
       "quality_gate": "yes",
       "quality_gate_failed": false,
       "card_url": "https://trello.com/c/K91cHQYD/4513-gallery-e-label-different-number-of-tags-6-on-the-gallery-page-7-in-the-select-image-pop-up"
+    },
+    {
+      "card_id": "6af4421a4792b5e9431ad944",
+      "ticket_name": "[SFTP CSV Import] support packaging information field",
+      "return_count": 1,
+      "current_status": "Delivered December 2026",
+      "assignee": "Yan, Ivanna Kavetska, Dave Hao, Iryna",
+      "created_date": "2026-12-16",
+      "quality_gate": "yes",
+      "quality_gate_failed": false,
+      "card_url": "https://trello.com/c/heRi9v8A/4553-sftp-csv-import-support-packaging-information-field"
     },
     {
       "card_id": "6afd72614d500779c3022fb6",
@@ -1455,119 +1477,35 @@
   ],
   "weekly": {
     "kpi": {
-      "total_cards": 63,
-      "returned_cards": 9,
-      "pct_returned": 14.3,
+      "total_cards": 34,
+      "returned_cards": 2,
+      "pct_returned": 5.9,
       "avg_return_count": 1.0,
       "failed_qg_count": 0
     },
     "tickets": [
       {
-        "card_id": "6b1294cccc27e7f6394a3dd2",
-        "ticket_name": "[Portal] Show full product name in the Overview dashboard Product filter",
-        "return_count": 1,
-        "current_status": "Code Review",
-        "assignee": "Yan, Taras Tsavolyk, Arthur Souviron, Iryna, vitalina.r",
-        "created_date": "2026-12-11",
-        "quality_gate": "yes",
-        "quality_gate_failed": false,
-        "card_url": "https://trello.com/c/2RmiRNbT/4588-portal-show-full-product-name-in-the-overview-dashboard-product-filter",
-        "new_returns": 1
-      },
-      {
-        "card_id": "6af4421a4792b5e9431ad944",
-        "ticket_name": "[SFTP CSV Import] support packaging information field",
-        "return_count": 1,
-        "current_status": "Development",
-        "assignee": "Yan, Ivanna Kavetska, Dave Hao, Iryna",
-        "created_date": "2026-12-07",
-        "quality_gate": "yes",
-        "quality_gate_failed": false,
-        "card_url": "https://trello.com/c/heRi9v8A/4553-sftp-csv-import-support-packaging-information-field",
-        "new_returns": 1
-      },
-      {
-        "card_id": "6afab9f2373efacc5aec85bc",
-        "ticket_name": "[MANUKA001] Consumer Scan QR",
+        "card_id": "6a5093aaf5812be5fe1c6f6c",
+        "ticket_name": "[MANUKA001] Migrate TCLM (TrustCodes Label Manager) to ST system",
         "return_count": 1,
         "current_status": "Development",
         "assignee": "Lance Huang - ScanTrust, Andrew, Iryna, Eli Conroy, vitalina.r, Martyn Hill",
-        "created_date": "2026-12-10",
+        "created_date": "2026-12-17",
         "quality_gate": "yes",
         "quality_gate_failed": false,
-        "card_url": "https://trello.com/c/Z4gjSyXk/4521-manuka001-consumer-scan-qr",
+        "card_url": "https://trello.com/c/pXGZ5NkC/4203-manuka001-migrate-tclm-trustcodes-label-manager-to-st-system",
         "new_returns": 1
       },
       {
-        "card_id": "6b1bdb679197a6ed492dbf18",
-        "ticket_name": "[Portal] Side menu opens slowly in Firefox because of the staging overlay",
-        "return_count": 1,
-        "current_status": "Development",
-        "assignee": "Taras Tsavolyk, Arthur Souviron, Iryna, vitalina.r",
-        "created_date": "2026-12-11",
-        "quality_gate": "yes",
-        "quality_gate_failed": false,
-        "card_url": "https://trello.com/c/4VZznZS1/4600-portal-side-menu-opens-slowly-in-firefox-because-of-the-staging-overlay",
-        "new_returns": 1
-      },
-      {
-        "card_id": "6aaba6d79f6d04f55dc9cdac",
-        "ticket_name": "[ST Pro] [UX] Contact us form (HubSpot) is not translated — English only in all languages",
+        "card_id": "6b2202f6eb72206fda33d173",
+        "ticket_name": "[Portal] Site Admin revamp: side menu layout, one company filter for all sections, sticky pagers",
         "return_count": 1,
         "current_status": "QA Review",
-        "assignee": "Iryna, Ivanna Kavetska, Arthur Souviron, Taras Tsavolyk",
-        "created_date": "2026-12-09",
+        "assignee": "Michael Tai, Iryna, vitalina.r",
+        "created_date": "2026-12-18",
         "quality_gate": "yes",
         "quality_gate_failed": false,
-        "card_url": "https://trello.com/c/BmekxKEJ/4586-st-pro-ux-contact-us-form-hubspot-is-not-translated-english-only-in-all-languages",
-        "new_returns": 1
-      },
-      {
-        "card_id": "6ad71306702dd1e158e690ca",
-        "ticket_name": "[STE][Android] Release 2.5.0",
-        "return_count": 1,
-        "current_status": "Done (only for QA team)",
-        "assignee": "Rizwan, vitalina.r, Iryna",
-        "created_date": "2026-12-10",
-        "quality_gate": "yes",
-        "quality_gate_failed": false,
-        "card_url": "https://trello.com/c/PjTcOPhx/4424-steandroid-release-250",
-        "new_returns": 1
-      },
-      {
-        "card_id": "6ada2f63c2c14f22722f7853",
-        "ticket_name": "[STE][Android] History: allow re-upload of finished uploads",
-        "return_count": 1,
-        "current_status": "Done (only for QA team)",
-        "assignee": "Rizwan, Tom.Ji, vitalina.r, Iryna",
-        "created_date": "2026-12-10",
-        "quality_gate": "yes",
-        "quality_gate_failed": false,
-        "card_url": "https://trello.com/c/Z4Hp7xRm/4452-steandroid-history-allow-re-upload-of-finished-uploads",
-        "new_returns": 1
-      },
-      {
-        "card_id": "6acd0bd8b95b08d697f51a91",
-        "ticket_name": "[BUBS002][STE][Android] Lookup task: support GS1 Digital Link QR",
-        "return_count": 1,
-        "current_status": "Done (only for QA team)",
-        "assignee": "Tom.Ji, vitalina.r, Lance Huang - ScanTrust, Iryna",
-        "created_date": "2026-12-09",
-        "quality_gate": "yes",
-        "quality_gate_failed": false,
-        "card_url": "https://trello.com/c/QGsaC9so/4411-bubs002steandroid-lookup-task-support-gs1-digital-link-qr",
-        "new_returns": 1
-      },
-      {
-        "card_id": "6acd0bd6fe68834a21342712",
-        "ticket_name": "[BUBS002][STE][iOS] Lookup task: support GS1 Digital Link QR",
-        "return_count": 1,
-        "current_status": "Ready for Release",
-        "assignee": "Rizwan, vitalina.r, Lance Huang - ScanTrust, Iryna",
-        "created_date": "2026-12-10",
-        "quality_gate": "yes",
-        "quality_gate_failed": false,
-        "card_url": "https://trello.com/c/k3J5qCgU/4410-bubs002steios-lookup-task-support-gs1-digital-link-qr",
+        "card_url": "https://trello.com/c/7KuXeGUI/4602-portal-site-admin-revamp-side-menu-layout-one-company-filter-for-all-sections-sticky-pagers",
         "new_returns": 1
       }
     ],
@@ -1577,9 +1515,9 @@
     "label": "Q4 2026",
     "is_new": false,
     "kpi": {
-      "total_cards": 388,
-      "returned_cards": 36,
-      "pct_returned": 9.3,
+      "total_cards": 396,
+      "returned_cards": 38,
+      "pct_returned": 9.6,
       "avg_return_count": 1.2,
       "failed_qg_count": 0
     },
@@ -1588,9 +1526,9 @@
         "card_id": "6aa7f8d3337a165dee392080",
         "ticket_name": "[FERN001] Separate Dashboard for Licensees",
         "return_count": 4,
-        "current_status": "Ready for Release",
+        "current_status": "Delivered December 2026",
         "assignee": "Iryna, Dave Hao, Bob Zhang, Ivanna Kavetska",
-        "created_date": "2026-12-07",
+        "created_date": "2026-12-16",
         "quality_gate": "yes",
         "quality_gate_failed": false,
         "card_url": "https://trello.com/c/gQO6deo6/4366-fern001-separate-dashboard-for-licensees",
@@ -1601,8 +1539,8 @@
         "ticket_name": "[MANUKA001] Data Migration",
         "return_count": 2,
         "current_status": "Development",
-        "assignee": "Andrew, Iryna, Lance Huang - ScanTrust, vitalina.r, Dave Hao, Eli Conroy",
-        "created_date": "2026-12-01",
+        "assignee": "Andrew, Iryna, Lance Huang - ScanTrust, vitalina.r, Dave Hao, Eli Conroy, Martyn Hill",
+        "created_date": "2026-12-15",
         "quality_gate": "yes",
         "quality_gate_failed": false,
         "card_url": "https://trello.com/c/RU1uVMYe/4484-manuka001-data-migration",
@@ -1626,7 +1564,7 @@
         "return_count": 2,
         "current_status": "Development",
         "assignee": "Lance Huang - ScanTrust, Andrew, Eli Conroy, Iryna, vitalina.r, Martyn Hill",
-        "created_date": "2026-12-11",
+        "created_date": "2026-12-17",
         "quality_gate": "yes",
         "quality_gate_failed": false,
         "card_url": "https://trello.com/c/pUknxKmN/4205-bubs001-migrate-tcas-trustcodes-activation-service-to-st-system",
@@ -1636,9 +1574,9 @@
         "card_id": "6aeaf61386c2dc169c4111ae",
         "ticket_name": "[BUBS001] Data Migration",
         "return_count": 2,
-        "current_status": "Ready for Release",
+        "current_status": "Development",
         "assignee": "Andrew, Iryna, Lance Huang - ScanTrust, vitalina.r, Dave Hao, Eli Conroy, Martyn Hill",
-        "created_date": "2026-12-01",
+        "created_date": "2026-12-16",
         "quality_gate": "yes",
         "quality_gate_failed": false,
         "card_url": "https://trello.com/c/t7eperz8/4485-bubs001-data-migration",
@@ -1655,18 +1593,6 @@
         "quality_gate_failed": false,
         "card_url": "https://trello.com/c/z33F1VfT/4227-va-help-page-shows-static-image-instead-of-scan-animation-before-how-to-scan",
         "new_returns": 2
-      },
-      {
-        "card_id": "6b1294cccc27e7f6394a3dd2",
-        "ticket_name": "[Portal] Show full product name in the Overview dashboard Product filter",
-        "return_count": 1,
-        "current_status": "Code Review",
-        "assignee": "Yan, Taras Tsavolyk, Arthur Souviron, Iryna, vitalina.r",
-        "created_date": "2026-12-11",
-        "quality_gate": "yes",
-        "quality_gate_failed": false,
-        "card_url": "https://trello.com/c/2RmiRNbT/4588-portal-show-full-product-name-in-the-overview-dashboard-product-filter",
-        "new_returns": 1
       },
       {
         "card_id": "69e8db97d51d2237e065399f",
@@ -1705,6 +1631,18 @@
         "new_returns": 1
       },
       {
+        "card_id": "6a5093aaf5812be5fe1c6f6c",
+        "ticket_name": "[MANUKA001] Migrate TCLM (TrustCodes Label Manager) to ST system",
+        "return_count": 1,
+        "current_status": "Development",
+        "assignee": "Lance Huang - ScanTrust, Andrew, Iryna, Eli Conroy, vitalina.r, Martyn Hill",
+        "created_date": "2026-12-17",
+        "quality_gate": "yes",
+        "quality_gate_failed": false,
+        "card_url": "https://trello.com/c/pXGZ5NkC/4203-manuka001-migrate-tclm-trustcodes-label-manager-to-st-system",
+        "new_returns": 1
+      },
+      {
         "card_id": "6b1142bb02d64f3e954d7adb",
         "ticket_name": "Portal: revamp the registration page",
         "return_count": 1,
@@ -1729,36 +1667,48 @@
         "new_returns": 1
       },
       {
-        "card_id": "6af4421a4792b5e9431ad944",
-        "ticket_name": "[SFTP CSV Import] support packaging information field",
-        "return_count": 1,
-        "current_status": "Development",
-        "assignee": "Yan, Ivanna Kavetska, Dave Hao, Iryna",
-        "created_date": "2026-12-07",
-        "quality_gate": "yes",
-        "quality_gate_failed": false,
-        "card_url": "https://trello.com/c/heRi9v8A/4553-sftp-csv-import-support-packaging-information-field",
-        "new_returns": 1
-      },
-      {
         "card_id": "6afab9f2373efacc5aec85bc",
         "ticket_name": "[MANUKA001] Consumer Scan QR",
         "return_count": 1,
         "current_status": "Development",
         "assignee": "Lance Huang - ScanTrust, Andrew, Iryna, Eli Conroy, vitalina.r, Martyn Hill",
-        "created_date": "2026-12-10",
+        "created_date": "2026-12-18",
         "quality_gate": "yes",
         "quality_gate_failed": false,
         "card_url": "https://trello.com/c/Z4gjSyXk/4521-manuka001-consumer-scan-qr",
         "new_returns": 1
       },
       {
+        "card_id": "6b1294cccc27e7f6394a3dd2",
+        "ticket_name": "[Portal] Show full product name in the Overview dashboard Product filter",
+        "return_count": 1,
+        "current_status": "QA Review",
+        "assignee": "Yan, Taras Tsavolyk, Arthur Souviron, Iryna, vitalina.r",
+        "created_date": "2026-12-18",
+        "quality_gate": "yes",
+        "quality_gate_failed": false,
+        "card_url": "https://trello.com/c/2RmiRNbT/4588-portal-show-full-product-name-in-the-overview-dashboard-product-filter",
+        "new_returns": 1
+      },
+      {
+        "card_id": "6b2202f6eb72206fda33d173",
+        "ticket_name": "[Portal] Site Admin revamp: side menu layout, one company filter for all sections, sticky pagers",
+        "return_count": 1,
+        "current_status": "QA Review",
+        "assignee": "Michael Tai, Iryna, vitalina.r",
+        "created_date": "2026-12-18",
+        "quality_gate": "yes",
+        "quality_gate_failed": false,
+        "card_url": "https://trello.com/c/7KuXeGUI/4602-portal-site-admin-revamp-side-menu-layout-one-company-filter-for-all-sections-sticky-pagers",
+        "new_returns": 1
+      },
+      {
         "card_id": "6b1bdb679197a6ed492dbf18",
         "ticket_name": "[Portal] Side menu opens slowly in Firefox because of the staging overlay",
         "return_count": 1,
-        "current_status": "Development",
+        "current_status": "QA Review",
         "assignee": "Taras Tsavolyk, Arthur Souviron, Iryna, vitalina.r",
-        "created_date": "2026-12-11",
+        "created_date": "2026-12-18",
         "quality_gate": "yes",
         "quality_gate_failed": false,
         "card_url": "https://trello.com/c/4VZznZS1/4600-portal-side-menu-opens-slowly-in-firefox-because-of-the-staging-overlay",
@@ -1918,6 +1868,18 @@
         "quality_gate": "yes",
         "quality_gate_failed": false,
         "card_url": "https://trello.com/c/K91cHQYD/4513-gallery-e-label-different-number-of-tags-6-on-the-gallery-page-7-in-the-select-image-pop-up",
+        "new_returns": 1
+      },
+      {
+        "card_id": "6af4421a4792b5e9431ad944",
+        "ticket_name": "[SFTP CSV Import] support packaging information field",
+        "return_count": 1,
+        "current_status": "Delivered December 2026",
+        "assignee": "Yan, Ivanna Kavetska, Dave Hao, Iryna",
+        "created_date": "2026-12-16",
+        "quality_gate": "yes",
+        "quality_gate_failed": false,
+        "card_url": "https://trello.com/c/heRi9v8A/4553-sftp-csv-import-support-packaging-information-field",
         "new_returns": 1
       },
       {
